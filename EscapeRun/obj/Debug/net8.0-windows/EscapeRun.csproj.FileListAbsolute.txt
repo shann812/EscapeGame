@@ -1,0 +1,38 @@
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\bin\Debug\net8.0-windows\EscapeRun.exe
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\bin\Debug\net8.0-windows\EscapeRun.deps.json
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\bin\Debug\net8.0-windows\EscapeRun.runtimeconfig.json
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\bin\Debug\net8.0-windows\EscapeRun.dll
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\bin\Debug\net8.0-windows\EscapeRun.pdb
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.BadEndForm.resources
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.GameForm.resources
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.Properties.Resources.resources
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.csproj.GenerateResource.cache
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.AssemblyInfoInputs.cache
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.AssemblyInfo.cs
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.csproj.CoreCompileInputs.cache
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.sourcelink.json
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.dll
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\refint\EscapeRun.dll
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.pdb
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\EscapeRun.genruntimeconfig.cache
+D:\Programist\c#\pet-\RunFromUkraineGame — копия\RunFromUkraineGame\obj\Debug\net8.0-windows\ref\EscapeRun.dll
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\bin\Debug\net8.0-windows\EscapeRun.exe
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\bin\Debug\net8.0-windows\EscapeRun.deps.json
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\bin\Debug\net8.0-windows\EscapeRun.runtimeconfig.json
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\bin\Debug\net8.0-windows\EscapeRun.dll
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\bin\Debug\net8.0-windows\EscapeRun.pdb
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.BadEndForm.resources
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.GameForm.resources
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.Properties.Resources.resources
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.csproj.GenerateResource.cache
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.AssemblyInfoInputs.cache
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.AssemblyInfo.cs
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.csproj.CoreCompileInputs.cache
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.sourcelink.json
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.dll
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\refint\EscapeRun.dll
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.pdb
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\EscapeRun.genruntimeconfig.cache
+D:\Programist\c#\pet-\EscapeRun\EscapeRun\obj\Debug\net8.0-windows\ref\EscapeRun.dll
